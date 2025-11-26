@@ -1,0 +1,14 @@
+C:\Users\Ucenik\source\repos\Vjezbakozoleep\Vjezbakozoleep\bin\Debug\net8.0\Vjezbakozoleep.exe
+C:\Users\Ucenik\source\repos\Vjezbakozoleep\Vjezbakozoleep\bin\Debug\net8.0\Vjezbakozoleep.deps.json
+C:\Users\Ucenik\source\repos\Vjezbakozoleep\Vjezbakozoleep\bin\Debug\net8.0\Vjezbakozoleep.runtimeconfig.json
+C:\Users\Ucenik\source\repos\Vjezbakozoleep\Vjezbakozoleep\bin\Debug\net8.0\Vjezbakozoleep.dll
+C:\Users\Ucenik\source\repos\Vjezbakozoleep\Vjezbakozoleep\bin\Debug\net8.0\Vjezbakozoleep.pdb
+C:\Users\Ucenik\source\repos\Vjezbakozoleep\Vjezbakozoleep\obj\Debug\net8.0\Vjezbakozoleep.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ucenik\source\repos\Vjezbakozoleep\Vjezbakozoleep\obj\Debug\net8.0\Vjezbakozoleep.AssemblyInfoInputs.cache
+C:\Users\Ucenik\source\repos\Vjezbakozoleep\Vjezbakozoleep\obj\Debug\net8.0\Vjezbakozoleep.AssemblyInfo.cs
+C:\Users\Ucenik\source\repos\Vjezbakozoleep\Vjezbakozoleep\obj\Debug\net8.0\Vjezbakozoleep.csproj.CoreCompileInputs.cache
+C:\Users\Ucenik\source\repos\Vjezbakozoleep\Vjezbakozoleep\obj\Debug\net8.0\Vjezbakozoleep.dll
+C:\Users\Ucenik\source\repos\Vjezbakozoleep\Vjezbakozoleep\obj\Debug\net8.0\refint\Vjezbakozoleep.dll
+C:\Users\Ucenik\source\repos\Vjezbakozoleep\Vjezbakozoleep\obj\Debug\net8.0\Vjezbakozoleep.pdb
+C:\Users\Ucenik\source\repos\Vjezbakozoleep\Vjezbakozoleep\obj\Debug\net8.0\Vjezbakozoleep.genruntimeconfig.cache
+C:\Users\Ucenik\source\repos\Vjezbakozoleep\Vjezbakozoleep\obj\Debug\net8.0\ref\Vjezbakozoleep.dll
